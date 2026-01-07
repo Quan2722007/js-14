@@ -42,7 +42,7 @@ function setArea() {
 
 function setMinInput() {
     let setMin = parseInt(minInput.value);
-    if (setMin <= sliderMin) {
+    if (setMin < sliderMin) {
         minInput.value = sliderMin;
     }
     minPrice.value = minInput.value;
@@ -50,7 +50,7 @@ function setMinInput() {
 }
 function setMaxInput() {
     let setMax = parseInt(maxInput.value);
-    if (setMax >= sliderMax) {
+    if (setMax > sliderMax) {
         maxInput.value = sliderMax;
     }
     maxPrice.value = maxInput.value;
