@@ -29,6 +29,7 @@ body {
         color: rgba(255, 166, 0, 0.589);
     }
     .price {
+        margin-top: 20px;
         width: 100%;
         height: 5px;
         background-color: rgb(88, 88, 88);
